@@ -101,6 +101,7 @@ uts-aggregator/
 ├── Dockerfile           # python:3.11-slim, non-root user
 ├── docker-compose.yml   # Bonus: publisher + aggregator terpisah
 ├── requirements.txt
+├── conftest.py
 ├── pytest.ini
 └── report.md            # Laporan teori T1-T8
 ```
